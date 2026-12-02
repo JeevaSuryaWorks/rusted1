@@ -26,6 +26,9 @@ cargo run --release -- https://httpbin.org/get -d 10 -c 10
 cargo run --release -- https://httpbin.org/post -m POST -n 50 -c 5 \
   -H "Content-Type: application/json" \
   -b '{"hello":"world"}'
+
+# Or run the compiled release binary directly
+./target/release/http-load-tester https://github.com -n 50 -c 10
 ```
 
 ## Project Structure
